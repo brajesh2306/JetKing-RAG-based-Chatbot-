@@ -1,0 +1,52 @@
+Jetking Bhopal – Cyber Security & Cloud Security Course (Full RAG-ready Information)
+
+1. Course Variants & Duration
+- Master’s in Cloud Computing & Cyber Security  
+  • Duration: 6 Months (Offline / Hybrid mode) 
+- Diploma in Cloud Computing & Cyber Security  
+  • Duration: 18 Months (Offline / Hybrid mode) 
+- Jetking Certified Cloud Computing & Cyber Security Professional  
+  • Duration: 20 Months (Offline / Hybrid mode) 
+- Ethical Hacking Specialist Certification  
+  • Duration: 2 Months (Offline / Hybrid mode) 
+
+2. Fee & Learning Mode
+- Flexible fee structure with One-Time or Installment options 
+- Modes: Offline & Hybrid formats offered across all courses  
+
+3. Core Curriculum & Syllabus
+Master’s & Diploma Courses include:
+- Hardware fundamentals, Networking Configuration & Troubleshooting, Operating Systems (Windows & Linux), CCNA, Cloud Platforms (AWS, Azure), Cyber Security (Ethical Hacking, Firewalls, Wireshark), Value-Add modules (AI, Edge, Blockchain, 5G, Quantum, IoT) :contentReference[oaicite:6]{index=6}  
+- Programming Basics (Python v3.9), MCSA 2019, RHCSA v8, AWS SAA-C02, Checkpoint & Wireshark, Kali Linux, Ethical Hacking v11  
+
+Ethical Hacking Specialist Course:
+- CEHv12-aligned curriculum, immersive hands-on labs, real-world projects, mentoring sessions, MasterClasses
+
+4. Why Choose This Course?
+- Developed with recruiter inputs; focuses on building job-ready, in-demand IT-IMS skills 
+- Taught by global faculty; multi-format learning resources (printed books, e-books, audiobooks, live classes) 
+
+5. Placement & Certification Support
+- 100% Job Guarantee upon successful course completion 
+- Access to 5000+ recruiter partners for placements 
+- NSDC / Skill India Certification included in Master’s course 
+
+6. Value-Add Benefits
+- Immersive curriculum with hands-on projects, portfolio-ready outcomes, mentoring sessions, career services including resume building and interview prep 
+
+7. Local Reputation & Highlights
+- Jetking Bhopal is known for strong training in Cyber Security, Ethical Hacking, Cloud Computing, CCNA and Hardware Networking with practical knowledge and hands-on experience :contentReference[oaicite:15]{index=15}  
+- Multiple student testimonials praise quality of instruction and placement outcome 
+
+8. Summary Table for Quick RAG Reference
+
+| Feature           | Details                                                                 |
+|------------------|-------------------------------------------------------------------------|
+| Course Types      | Master (6 mo), Diploma (18 mo), Professional (20 mo), Ethical Hacking (2 mo) |
+| Learning Modes    | Offline / Hybrid with flexible fees                                       |
+| Key Modules       | Hardware, Networking, Linux/Windows OS, Cloud (AWS/Azure), Cybersecurity, Ethical Hacking, Value-Add Technologies |
+| Certifications    | Jetking Certificate + NSDC; aligned to AWS/Azure/CEH/Azure/AWS certs      |
+| Placement Support | 100% Job Guarantee, 5000+ Recruiter Network, Career Services             |
+| Extras            | Immersive projects, mentor support, multi-format learning resources     |
+| Local Strength    | Strong presence in Bhopal; praised for practical teaching & placements   |
+

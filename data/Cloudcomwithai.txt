@@ -1,0 +1,129 @@
+Jetking Bhopal – Cloud Computing with AI (Full Information)
+
+1. Course Overview
+The Cloud Computing with AI program at Jetking Bhopal is designed to build job-ready professionals who can manage cloud platforms, AI-powered IT operations, and modern infrastructure. Students learn from basics of hardware to advanced topics like Cloud (AWS + Azure), AI monitoring tools, and Edge Computing – all with hands-on training.
+
+2. Duration & Mode of Learning
+- Total Duration: 15 Months (Fast-track in 12 Months)
+- Learning Mode:
+   • Offline Classes at Jetking Bhopal Centre
+   • Online Classes with Live Sessions + 24/7 LMS Access
+- Batch Timings: Morning, Evening, and Weekend (flexible options)
+
+3. Course Fee (Dummy)
+- Offline: ₹1,25,000 (Installment & EMI available)
+- Online: ₹95,000 (with EMI options)
+- Scholarships: Early Bird discounts up to 20%
+
+4. Modules & Subjects Covered
+
+Module 1 – Job-Ready Technologies
+- PC Hardware Installation & Troubleshooting
+- RAM, Motherboard, Processor & Graphics Issues
+- Storage Devices & SMPS
+- Cooling Mechanisms (Air vs. Liquid Cooling)
+- Peripheral Devices, Printers, Scanners
+- Laptop Parts Identification & Troubleshooting
+- Server Hardware (Processor, RAM, Hot Swappable Devices)
+- Troubleshooting using AI Tools (Diagnostic, Predictive Maintenance)
+
+Module 2 – Operating Systems (Windows + Linux)
+- Windows 11 Installation, Upgradation, Migration
+- Linux Flavors: CentOS & Ubuntu
+- Dual Boot Installation
+- Personalization, Security & Networking in Windows 11
+- Linux File Management, Disk & User Management
+- PowerShell & WSL
+- Troubleshooting OS Issues with AI Tools
+
+Module 3 – Service Desk & Tools
+- Introduction to Service Desk/Helpdesk
+- Zoho, ServiceNow, Nagios, Jira Admin
+- Practical exposure using simulated environments
+- AI-Enabled Service Desk & Monitoring Tools
+
+Module 4 – Networking Essentials
+- Network Devices, Topology, OSI & TCP/IP Models
+- Ethernet, IP Addressing, Subnetting
+- LAN & Wi-Fi Setup with Security
+- DHCP, DNS Configuration
+- Wireshark for Network Monitoring
+- VPN, Firewall, IDS/IPS basics
+- Remote Troubleshooting with PUTTY, RDP, TeamViewer
+- Network Security & Documentation
+
+Module 5 – Microsoft 365 & Outlook
+- MS Word, Excel (Pivot Tables, Formulas), PowerPoint
+- MS Teams, SharePoint, OneDrive
+- Outlook & Google Workspace Configuration
+- Troubleshooting PST/OST, Backup, Performance Issues
+- License & User Management
+
+Module 6 – Behavioral & Soft Skills
+- Workplace Etiquette, Organizational SOPs
+- Security Awareness Training
+- Risk Communication Strategies
+- Communication Skills, Group Discussions, Leadership
+- Interview Preparation (HR + Technical)
+- Resume Building as per JD
+
+Module 7 – Next Job Role Technologies
+- CCNA (Routing, Switching, WAN, Automation)
+- MCSA (Windows Server 2022, ADDS, Hyper-V, Backup)
+- RedHat Linux SA1 (User Management, OpenSSH, Logs, Networking)
+- Cloud Computing (AWS + Azure)
+   • Azure IAM, Storage, Monitoring, Networking
+   • AWS EC2, S3, VPC, Route53, IAM
+   • Cloud Automation & Deployment
+
+Module 8 – Aspirational Technologies (AI & Edge)
+- Prompt Engineering (ChatGPT, Copilot, Real Use Cases)
+- AI Fundamentals (NER, Bag of Words, TF-IDF)
+- AI-Powered Monitoring (Splunk, Rubrik, Grafana)
+- AI in Remote Support (LogMeIn, Lansweeper)
+- AI Computer Repair Tools (SolarWinds NPM, CPU-Z AI, Recuva AI)
+- Edge Computing: Architecture, Components, Use Cases
+
+5. Tools & Technologies
+- Cloud Platforms: AWS, Azure
+- AI Tools: Splunk, Grafana, LogMeIn Rescue, Rubrik
+- Networking: Cisco Devices, Wireshark, Firewall (Fortinet)
+- OS: Windows 11, Linux (CentOS, Ubuntu, RHEL)
+- Productivity: MS 365, Teams, Google Workspace
+- Soft Skills: English Communication, Personality Development
+
+6. Certification
+- Jetking Certified Cloud & AI Professional
+- Optional: Microsoft Azure / AWS Global Certifications
+- RedHat SA1 & CCNA certification support
+
+7. Placement Guarantee
+- 100% Job Guarantee on completion with required performance
+- Job Roles:
+   • Cloud Engineer
+   • Desktop/IT Support Engineer
+   • Network Engineer
+   • Server Administrator
+   • AI Support Specialist
+   • Prompt Engineer
+   • Data Center Operations Engineer
+- Average Salary Package: 3.5 – 8 LPA (depending on role & company)
+- Placement Partners: TCS, Wipro, HCL, Infosys, Amazon, Capgemini, Startups
+
+8. Extra Benefits
+- Internship Guarantee (with partner companies)
+- Portfolio Development (projects & GitHub profile)
+- Access to Jetking Job Hub with 5000+ hiring partners
+- Mock Interviews, Resume Reviews, Personalized Mentorship
+- Lifelong Learning via LMS Access
+
+9. FAQs
+Q: Is prior IT experience required?
+A: No, this course covers basics to advanced level.
+Q: Does Jetking provide global certification prep?
+A: Yes, students are trained for AWS, Azure, RedHat, and CCNA.
+Q: Will I get placement in AI-specific roles?
+A: Yes, we provide roles in AI-powered IT support, monitoring, and cloud automation.
+
+Final Pitch:
+The Jetking Cloud Computing with AI Program transforms students into complete cloud and AI professionals with hands-on learning, global certification support, and 100% placement guarantee – making it the perfect career launchpad for the next generation of IT leaders.

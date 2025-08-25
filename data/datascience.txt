@@ -1,0 +1,83 @@
+Jetking Bhopal – Data Science Course (Full Information)
+
+1. Course Overview
+The Data Science Program at Jetking Bhopal is designed to prepare students for high-demand roles such as Data Analyst, Data Scientist, Machine Learning Engineer, and Business Intelligence Specialist. It covers the end-to-end lifecycle of data, from collection and cleaning to visualization, machine learning, and deployment.
+
+2. Duration & Mode of Learning
+- Total Duration: 12 Months (can be completed in fast-track 9 months)
+- Learning Mode:
+   • Offline Classes at Jetking Bhopal Centre
+   • Online Classes with Live Sessions + Recorded Access
+- Class Timings: Flexible batches (Morning / Evening / Weekend)
+
+3. Course Fee (Dummy)
+- Offline Mode: ₹ 95,000 (Installments available)
+- Online Mode: ₹ 75,000 (EMI options available)
+- Scholarship Offers: Up to 20% for early registrations
+
+4. Subjects & Modules Covered
+
+Module 1 – Foundation
+- Introduction to Data Science & Analytics
+- Statistics & Probability for Data Science
+- Python Programming (Basics to Advanced)
+- Data Handling with NumPy & Pandas
+
+Module 2 – Data Processing & Visualization
+- Data Cleaning & Preprocessing
+- Data Visualization (Matplotlib, Seaborn, Plotly)
+- SQL for Data Science
+- Excel for Data Analytics
+
+Module 3 – Machine Learning
+- Supervised Learning (Regression, Classification)
+- Unsupervised Learning (Clustering, PCA)
+- Model Selection & Evaluation Metrics
+- Introduction to Neural Networks
+
+Module 4 – Advanced Analytics
+- Deep Learning (TensorFlow / PyTorch Basics)
+- Natural Language Processing (NLP)
+- Big Data Concepts (Hadoop, Spark Introduction)
+- Cloud Deployment for ML Models (AWS/Azure)
+
+Module 5 – Projects & Capstone
+- Real-World Projects in Finance, Healthcare, E-Commerce
+- Capstone Project (End-to-End Data Science Workflow)
+- Portfolio Development & GitHub Profile Setup
+
+5. Tools & Technologies Covered
+- Programming Languages: Python, R (introductory)
+- Libraries: NumPy, Pandas, Matplotlib, Seaborn, Scikit-learn, TensorFlow, PyTorch
+- Databases: SQL, MongoDB (intro)
+- Tools: Jupyter Notebook, PowerBI, Tableau
+- Cloud: AWS, Azure (basic integration)
+
+6. Certification
+- Students receive a Jetking Data Science Professional Certificate after course completion.
+- Global Certificate Options: Microsoft / AWS Certified AI Practitioner (optional exams).
+
+7. Placement Guarantee
+- 100% Job Guarantee upon successful completion (with minimum attendance & passing score).
+- Placement Assistance for roles:
+   • Data Analyst (3–5 LPA)
+   • Business Analyst (4–6 LPA)
+   • Data Scientist (5–10 LPA)
+- Recruiters include TCS, Wipro, Accenture, Infosys, Capgemini, Amazon, Startups.
+
+8. Extra Benefits
+- Soft Skills Training: Communication, Business English, Interview Preparation
+- Internship Guarantee: Paid internship opportunities in partner companies
+- Passport & Bonafide Certificate: Students can attend placement drives at any Jetking centre in India
+- Lifelong Learning Access: Continued access to recorded lectures & alumni network
+
+9. FAQs
+Q: Can I do this course without coding background?
+A: Yes, the program starts from basics.
+Q: Is the certificate recognized globally?
+A: Yes, Jetking certification is valid across India and alumni are placed worldwide.
+Q: Can I do this while working?
+A: Yes, we have weekend and evening batches for working professionals.
+
+Final Pitch:
+The Jetking Bhopal Data Science Course is a complete career program with industry-ready curriculum, 100% placement guarantee, real projects, internships, and global recognition – making it the best choice for anyone aiming for a career in Data Science.
