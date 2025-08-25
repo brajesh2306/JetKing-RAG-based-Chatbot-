@@ -1,22 +1,17 @@
+# app/main.py
 from fastapi import FastAPI
-from pydantic import BaseModel
+from app.rag_pipeline import query_rag
 
-# FastAPI instance
 app = FastAPI()
 
-# Input schema
-class Query(BaseModel):
-    question: str
-
-# Root route
 @app.get("/")
-def home():
-    return {"message": "Jetking Chatbot Backend is running!"}
+def root():
+    return {"message": "RAG Chatbot Backend Running ✅"}
 
-# Q&A endpoint (dummy reply for now)
-@app.post("/ask")
-def ask_bot(query: Query):
-    return {
-        "question": query.question,
-        "reply": f"Dummy reply for: {query.question}"
-    }
+@app.post("/rag_query")
+def rag_query(input_data: dict):
+    user_query = input_data.get("query", "")
+    if not user_query:
+        return {"error": "Query cannot be empty"}
+    result = query_rag(user_query)
+    return result

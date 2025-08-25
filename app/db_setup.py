@@ -9,7 +9,7 @@ def load_documents(data_path="data"):
     docs = []
     for file in os.listdir(data_path):
         if file.endswith(".txt"):
-            loader = TextLoader(os.path.join(data_path, file))
+            loader = TextLoader(os.path.join(data_path, file), encoding="utf-8")  # ✅ utf-8 fix
             docs.extend(loader.load())
     return docs
 
@@ -22,25 +22,29 @@ def split_documents(documents):
     )
     return splitter.split_documents(documents)
 
-# Step 3: Create embeddings
-def create_embeddings():
-    return SentenceTransformer("all-MiniLM-L6-v2")
+# Step 3: Wrapper for embeddings
+class SentenceTransformerEmbeddings:
+    def __init__(self, model_name="all-MiniLM-L6-v2"):
+        self.model = SentenceTransformer(model_name)
+
+    def embed_documents(self, texts):
+        return self.model.encode(texts, show_progress_bar=True).tolist()
+
+    def embed_query(self, text):
+        return self.model.encode([text])[0].tolist()
 
 # Step 4: Save Vector DB
 def build_vector_db(data_path="data", db_path="embeddings/faiss_index"):
     docs = load_documents(data_path)
     chunks = split_documents(docs)
 
-    model = create_embeddings()
-
-    # Convert texts to embeddings
     texts = [chunk.page_content for chunk in chunks]
-    vectors = model.encode(texts)
 
-    # Store in FAISS
-    vectorstore = FAISS.from_embeddings(vectors, texts)
+    embedding_function = SentenceTransformerEmbeddings()
 
-    # Save
+    # ✅ This is the clean & correct way
+    vectorstore = FAISS.from_texts(texts, embedding_function)
+
     vectorstore.save_local(db_path)
     print(f"✅ Vector DB saved at {db_path}")
 
