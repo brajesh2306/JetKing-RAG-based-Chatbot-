@@ -14,7 +14,7 @@ def load_vectorstore():
 # 🔹 Query Pipeline
 def query_rag(user_query: str):
     vectorstore = load_vectorstore()
-    docs = vectorstore.similarity_search(user_query, k=3)
+    docs = vectorstore.similarity_search(user_query, k=1)
 
     # Top 3 context chunks
     context = "\n".join([d.page_content for d in docs])

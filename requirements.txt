@@ -3,3 +3,13 @@ uvicorn
 langchain 
 sentence-transformers 
 faiss-cpu
+openai-whisper 
+pyttsx3 
+SpeechRecognition
+torch 
+transformers 
+accelerate 
+bitsandbytes 
+faiss-cpu 
+langchain 
+sentence-transformers
