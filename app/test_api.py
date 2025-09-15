@@ -91,7 +91,7 @@ import requests
 
 url = "http://127.0.0.1:8000/rag_query"
 
-data = {"query": "Tell me about data science fees."}
+data = {"query": "which is the best course in jetking for freshers?"}
 
 response = requests.post(url, json=data)  # ✅ POST request
 print(response.status_code, response.json())
